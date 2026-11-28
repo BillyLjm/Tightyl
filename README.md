@@ -13,14 +13,26 @@ This is a fork of the [Tightyl](https://github.com/okke-formsma/dactyl-manuform-
 └── things/         # Printable 3D meshes
 ```
 
-## Changelog
+## How to Assemble
 
-I only made small changes to the original Tightyl design: completely preserving the exterior, but made some tweaks to make it easier to print on my 3d printer. Changes are documented below.
+1. Print the case parts in a 3D printer.
+2. Add M3 heat set inserts to the circular posts at the bottom of the case
+3. Install the switches into the case, and wire it up following the wiring diagram below.
+4. Flash the qmk firmware in `qmk/` into the microcontroller. Instructions are in `qmk/readme.md`.
 
- - Added a GX12 mount hole; can be modified for any other panel mount connectors (e.g. GX16) *(trrs might short the microcontroller when hotplugging)*
- - Added a holder for a raspberry pi pico (or clones)
- - Made walls thicker *(the original had thin wall print defects near the thumb cluster; at the sharp angle of the base and the topmost horn)*
- - Moved bottom screw posts to connect to the walls, and made them thicker and more robust
+### Wiring Diagram
+
+#### Right Half
+
+![Wiring diagram of the right half](img/wiring_right.svg)
+
+#### Left Half
+
+![Wiring diagram of the left half](img/wiring_left.svg)
+
+## Keymap
+
+![Default keymap](img/keymap.svg)
 
 ## How to Customise the Case
 
@@ -59,12 +71,14 @@ You'll probably want to change:
 
 For the left half, just mirror the right half in your slicer software.
 
-## How to Assemble
+## Changelog
 
-1. Print the case parts in a 3D printer.
-2. Add M3 heat set inserts to the circular posts at the bottom of the case
-3. Install the switches into the case, and wire it up following `/qmk/keyboard.json`.
-4. Flash the qmk firmware into the micronctoller. Instructions are in `qmk/readme.md`.
+I only made small changes to the original Tightyl design: completely preserving the exterior, but made some tweaks to make it easier to print on my 3d printer. Changes are documented below.
+
+ - Added a GX12 mount hole; can be modified for any other panel mount connectors (e.g. GX16) *(trrs might short the microcontroller when hotplugging)*
+ - Added a holder for a raspberry pi pico (or clones)
+ - Made walls thicker *(the original had thin wall print defects near the thumb cluster; at the sharp angle of the base and the topmost horn)*
+ - Moved bottom screw posts to connect to the walls, and made them thicker and more robust
 
 ## License
 
